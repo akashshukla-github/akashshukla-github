@@ -17,7 +17,7 @@ I build and explore practical AI systems grounded in mathematics, machine learni
 | [AI Clinical Companion](https://github.com/akashshukla-github/AI-CLINICAL-COMPANION) | B.Tech team project exploring retrieval-augmented medical information question answering; an educational prototype, not a clinical tool. | LangChain, Hugging Face, Pinecone, Flask |
 | [Student Placement Prediction](https://github.com/akashshukla-github/student_placement_prediction) | Supervised classification and exploratory data analysis with Logistic Regression and Random Forest. | scikit-learn, pandas, Matplotlib |
 
-### AI Clinical Companion · B.Tech team capstone
+### AI Clinical Companion · B.Tech Major Project
 
 - Explore how MiniLM and Pinecone retrieve three passages for Llama 3.1 in the [illustrated walkthrough](https://github.com/akashshukla-github/AI-CLINICAL-COMPANION#from-a-question-to-an-answer).
 - [Try the browser reference desk in Colab](https://colab.research.google.com/github/akashshukla-github/AI-CLINICAL-COMPANION/blob/main/Reference_Desk.ipynb) with eight sourced notes and no API key.
